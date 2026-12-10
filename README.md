@@ -11,7 +11,7 @@ To analyse an audio signal and remove noise
 PC installed with SCILAB.
 
 **PROGRAM:**
-
+```
 // DISCRETE FOURIER TRANSFORM 
 clc;
 clear;
@@ -88,6 +88,7 @@ wavwrite(output,Fs,"clean_audio.wav");
 
 disp("Audio Noise Removal Completed Successfully");
 disp("Output saved as clean_audio.wav");
+```
 
 **OUTPUT:**
 
